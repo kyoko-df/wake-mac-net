@@ -1,0 +1,33 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Backup files
+*.bak
+*.swp
+*.swo
+*~
+
+# SSH keys and sensitive files
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+.ssh/
+
+# Log files
+*.log
+
+# Environment files
+.env
+.env.local
